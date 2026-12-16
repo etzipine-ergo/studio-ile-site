@@ -131,7 +131,7 @@
     var masthead = document.getElementById('masthead');
     var hero = document.getElementById('accueil');
     function onScroll() {
-      var past = hero.getBoundingClientRect().bottom < window.innerHeight * 0.55;
+      var past = window.scrollY > 60 || hero.getBoundingClientRect().bottom < window.innerHeight * 0.95;
       masthead.setAttribute('data-visible', past ? 'true' : 'false');
     }
     onScroll();
